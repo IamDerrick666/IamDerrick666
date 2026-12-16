@@ -31,5 +31,5 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=BQxBdVYA
 | Repository | Description |
 |---|---|
 | [Diamond](https://github.com/IamDerrick666/Diamond) | Quasi-multimodal training and hybrid backbone for cross-dataset segmentation |
-| [SSCU-Net](https://github.com/IamDerrick666/SSCU-Net) | Two-level U-shaped convolutional network for medical image segmentation |
+| [SSCU-Net](https://github.com/YF-W/SSCU-Net) | Two-level U-shaped convolutional network for medical image segmentation |
 | [segmentation-toolbox](https://github.com/IamDerrick666/segmentation-toolbox) | Lightweight PyTorch template for 2D binary segmentation experiments |
